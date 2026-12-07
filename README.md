@@ -1,9 +1,9 @@
 # quantum-one-liner
 
-I would tell you whether the quantum computer finished, but observing the progress bar is exactly what broke it.
+[![make.fun](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yangzihao-makefun/quantum-one-liner/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yangzihao-makefun/quantum-one-liner/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-Bounty: https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676
+A make.fun bounty entry for [u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676).
 
-![badge](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)
-![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yangzihao-makefun/quantum-one-liner/rank.svg)
-![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yangzihao-makefun/quantum-one-liner/reward.svg)
+Run: `python3 main.py`
